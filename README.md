@@ -1,10 +1,24 @@
+<div align="center">
+
 # Shubham Upadhyay
 
-**Software Engineer · Backend Developer · Systems Builder**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=06b6d4&center=true&vCenter=true&width=500&lines=Software+Engineer;Backend+Developer;Systems+and+Tools+Builder" alt="Typing SVG" />
 
-I design and build backend systems, developer tools, and practical CLI utilities. I am interested in database performance, concurrent programming, and software maintainability.
+<br />
+
+<!-- Modern & Premium Developer GIF -->
+<img src="https://media.giphy.com/media/qgQUggAC3PfvGTJVPQ/giphy.gif" width="380" alt="Developer Coding" />
+
+<br /><br />
+
+I design and build backend systems, developer tools, and practical CLI utilities.<br />
+Focused on database performance, concurrent programming, and software maintainability.
+
+<br />
 
 [Website](https://shubhamlabs.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shubham-upadhyay-shubhamlabs/) &nbsp;·&nbsp; [GitHub Repositories](https://github.com/ShubhamLabs-Shubham?tab=repositories)
+
+</div>
 
 ---
 
@@ -30,13 +44,13 @@ developer:
 | Area | Technologies |
 | :--- | :--- |
 | **Core Development** | Go (Golang) · PHP · Laravel · Node.js · Python |
-| **Data Systems** | MySQL · MongoDB · Redis (Caching & Queues) |
+| **Data Systems** | PostgreSQL · MySQL · MongoDB · Redis (Caching & Queues) |
 | **DevOps & Tooling** | Docker · Linux (CLI Automation) · Nginx · Git & GitHub Actions |
 
 <br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,go,nodejs,python,js,mysql,mongodb,redis,docker,nginx,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,go,nodejs,python,js,postgres,mysql,mongodb,redis,docker,nginx,linux,git,github" />
 </p>
 
 ### Featured Projects
