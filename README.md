@@ -49,8 +49,12 @@ developer:
 ### Git Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShubhamLabs-Shubham&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Snapshot" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamLabs-Shubham&layout=compact&hide_border=true&theme=github_dark&langs_count=6&custom_title=Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ShubhamLabs-Shubham&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=My%20GitHub%20Statistics" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamLabs-Shubham&layout=compact&theme=tokyonight&langs_count=6&custom_title=My%20Programming%20Languages" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ShubhamLabs-Shubham&theme=tokyonight" width="60%" />
 </p>
 
 ### Contribution Activity
