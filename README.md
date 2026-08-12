@@ -33,6 +33,12 @@ developer:
 | **Data Systems** | MySQL · MongoDB · Redis (Caching & Queues) |
 | **DevOps & Tooling** | Docker · Linux (CLI Automation) · Nginx · Git & GitHub Actions |
 
+<br />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,go,nodejs,python,js,mysql,mongodb,redis,docker,nginx,linux,git,github" />
+</p>
+
 ### Featured Projects
 
 | Project | Stack & Focus | Description |
@@ -42,16 +48,10 @@ developer:
 
 ### Git Analytics
 
-<table border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=ShubhamLabs-Shubham&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Snapshot" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamLabs-Shubham&layout=compact&hide_border=true&theme=github_dark&langs_count=6&custom_title=Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShubhamLabs-Shubham&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Snapshot" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamLabs-Shubham&layout=compact&hide_border=true&theme=github_dark&langs_count=6&custom_title=Languages" width="49%" />
+</p>
 
 ### Contribution Activity
 
