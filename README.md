@@ -1,22 +1,15 @@
 <div align="center">
 
-# Shubham Upadhyay
+# 🚀 Shubham Upadhyay
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=06b6d4&center=true&vCenter=true&width=500&lines=Software+Engineer;Backend+Developer;Systems+and+Tools+Builder" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=06b6d4&center=true&vCenter=true&width=600&lines=Backend+Engineering;SaaS;AI;Product+Development" alt="Typing SVG" />
 
-<br />
+<p>
+  💻 I design and build backend systems, SaaS architectures, and practical developer tools.<br />
+  🎯 Focused on database performance, concurrent programming, and software maintainability.
+</p>
 
-<!-- Modern & Premium Developer GIF -->
-<img src="https://media.giphy.com/media/qgQUggAC3PfvGTJVPQ/giphy.gif" width="380" alt="Developer Coding" />
-
-<br /><br />
-
-I design and build backend systems, developer tools, and practical CLI utilities.<br />
-Focused on database performance, concurrent programming, and software maintainability.
-
-<br />
-
-[Website](https://shubhamlabs.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shubham-upadhyay-shubhamlabs/) &nbsp;·&nbsp; [GitHub Repositories](https://github.com/ShubhamLabs-Shubham?tab=repositories)
+🌐 [Website](https://shubhamlabs.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/shubham-upadhyay-shubhamlabs/) &nbsp;·&nbsp; 📦 [GitHub Repositories](https://github.com/ShubhamLabs-Shubham?tab=repositories)
 
 </div>
 
