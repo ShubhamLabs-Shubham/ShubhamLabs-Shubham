@@ -2,7 +2,7 @@
 
 # 🚀 Shubham Upadhyay
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=06b6d4&center=true&vCenter=true&width=600&lines=Backend+Engineering;SaaS;AI;Product+Development" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=06b6d4&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Backend+SaaS+Development;PHP+•+Laravel+•+Go+•+REST+APIs;Building+Scalable+Products+%26+Exploring+AI" alt="Typing SVG" />
 
 <p>
   💻 I design and build backend systems, SaaS architectures, and practical developer tools.<br />
