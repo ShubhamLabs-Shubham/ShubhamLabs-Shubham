@@ -79,30 +79,6 @@ developer:
 
 ### 🌐 Portfolio
 
-<table>
-<tr>
-<td width="70%" valign="top">
-
-#### SHUBHAMLAbs
-**Software · Tools · Experiments**
-
-A developer-focused space for useful software, tools, and technical experiments.
-
-[**EXPLORE SHUBHAMLAbs →**](https://shubhamlabs.com)
-
-</td>
-<td width="30%" align="center" valign="middle">
-
-```text
-BUILD
-  ↓
-LEARN
-  ↓
-IMPROVE
-  ↓
-SHIP
-```
-
-</td>
-</tr>
-</table>
+| Platform | Mission &amp; Focus | Development Cycle |
+| :--- | :--- | :--- |
+| [**SHUBHAMLAbs ↗**](https://shubhamlabs.com) <br><sub>Software · Tools · Experiments</sub> | A developer-focused space hosting practical software projects, CLI utilities, and technical research. | **BUILD** &nbsp;→&nbsp; **LEARN** &nbsp;→&nbsp; **IMPROVE** &nbsp;→&nbsp; **SHIP** |
