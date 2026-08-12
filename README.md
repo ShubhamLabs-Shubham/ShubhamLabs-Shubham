@@ -34,28 +34,11 @@ developer:
 
 ### Technical Capabilities
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="25%" align="left">Area</th>
-      <th width="75%" align="left">Technologies</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Core Development</b></td>
-      <td>Go (Golang) · PHP · Laravel · Node.js · Python</td>
-    </tr>
-    <tr>
-      <td><b>Data Systems</b></td>
-      <td>PostgreSQL · MySQL · MongoDB · Redis (Caching &amp; Queues)</td>
-    </tr>
-    <tr>
-      <td><b>DevOps &amp; Tooling</b></td>
-      <td>Docker · Linux (CLI Automation) · Nginx · Git &amp; GitHub Actions</td>
-    </tr>
-  </tbody>
-</table>
+| Area | Technologies &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| :--- | :--- |
+| **Core Development** | Go (Golang) · PHP · Laravel · Node.js · Python |
+| **Data Systems** | PostgreSQL · MySQL · MongoDB · Redis (Caching &amp; Queues) |
+| **DevOps &amp; Tooling** | Docker · Linux (CLI Automation) · Nginx · Git &amp; GitHub Actions |
 
 <br />
 
