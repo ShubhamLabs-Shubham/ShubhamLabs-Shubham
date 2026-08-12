@@ -20,7 +20,7 @@
 ```yaml
 developer:
   name: "Shubham Upadhyay"
-  role: "Software Engineer"
+  role: "Senior Software Engineer"
   focus:
     - "Backend Systems"
     - "Developer Tools"
@@ -31,14 +31,13 @@ developer:
     - "Improve continuously"
   status: "building..."
 ```
-
 ### Technical Capabilities
 
-| Area | Technologies &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
-| :--- | :--- |
-| **Core Development** | Go (Golang) · PHP · Laravel · Node.js · Python |
-| **Data Systems** | PostgreSQL · MySQL · MongoDB · Redis (Caching &amp; Queues) |
-| **DevOps &amp; Tooling** | Docker · Linux (CLI Automation) · Nginx · Git &amp; GitHub Actions |
+| Area | Technologies | Description &amp; Focus |
+| :--- | :--- | :--- |
+| **Core Development** | Go (Golang) · PHP · Laravel · Node.js · Python | Designing robust APIs, building concurrent CLI utilities, and implementing clean SaaS backends. |
+| **Data Systems** | PostgreSQL · MySQL · MongoDB · Redis (Caching &amp; Queues) | Optimizing queries, managing relational schemas, schema-less document stores, and memory caches. |
+| **DevOps &amp; Tooling** | Docker · Linux (CLI Automation) · Nginx · Git &amp; GitHub Actions | Scripting automation, environment containerization, web server configurations, and CI/CD pipelines. |
 
 <br />
 
