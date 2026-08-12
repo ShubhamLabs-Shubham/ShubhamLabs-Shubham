@@ -1,29 +1,29 @@
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <h1>Shubham Upadhyay</h1>
-      <p><strong>Software Engineer · Backend Developer · Systems Builder</strong></p>
-      <p>I design and build robust backend architectures, developer tools, and practical CLI utilities. I am interested in database performance, concurrent programming, and software maintainability.</p>
-      <br />
-      <p>
-        <a href="https://shubhamlabs.com"><b>Website ↗</b></a> &nbsp;·&nbsp;
-        <a href="https://www.linkedin.com/in/shubham-upadhyay-shubhamlabs/"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/ShubhamLabs-Shubham?tab=repositories"><b>Repositories ↗</b></a>
-      </p>
-    </td>
-    <td width="40%" valign="top">
-      <strong>System Specifications</strong>
-      <br /><br />
-      <code><b>Role:</b> Software Engineer</code><br />
-      <code><b>Core:</b> Go · PHP · Laravel · Node.js</code><br />
-      <code><b>Data:</b> MySQL · MongoDB · Redis</code><br />
-      <code><b>Infra:</b> Docker · Linux · Nginx</code><br />
-      <code><b>Status:</b> building_useful_things</code>
-    </td>
-  </tr>
-</table>
+# Shubham Upadhyay
+
+**Software Engineer · Backend Developer · Systems Builder**
+
+I design and build backend systems, developer tools, and practical CLI utilities. I am interested in database performance, concurrent programming, and software maintainability.
+
+[Website](https://shubhamlabs.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shubham-upadhyay-shubhamlabs/) &nbsp;·&nbsp; [GitHub Repositories](https://github.com/ShubhamLabs-Shubham?tab=repositories)
 
 ---
+
+### ⚙️ System Config
+
+```yaml
+developer:
+  name: "Shubham Upadhyay"
+  role: "Software Engineer"
+  focus:
+    - "Backend Systems"
+    - "Developer Tools"
+    - "API Performance"
+  principles:
+    - "Keep it practical"
+    - "Make it reliable"
+    - "Improve continuously"
+  status: "building..."
+```
 
 ### Technical Capabilities
 
@@ -64,3 +64,35 @@
   <br />
   <sub>Every commit leaves a trace. Keep learning.</sub>
 </div>
+
+<br />
+
+### 🌐 Portfolio
+
+<table>
+<tr>
+<td width="70%" valign="top">
+
+#### SHUBHAMLAbs
+**Software · Tools · Experiments**
+
+A developer-focused space for useful software, tools, and technical experiments.
+
+[**EXPLORE SHUBHAMLAbs →**](https://shubhamlabs.com)
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+```text
+BUILD
+  ↓
+LEARN
+  ↓
+IMPROVE
+  ↓
+SHIP
+```
+
+</td>
+</tr>
+</table>
